@@ -16,7 +16,7 @@ language = "FSharp"
 
 [grammars.fsharp]
 repository = "https://github.com/MangelMaxime/tree-sitter-fsharp"
-commit = "dd0f511f2a5e33daa27c4a0f72e288c78f587f14"
+commit = "b044f2106c7a549e53ea410ebfba036d6447a118"
 
 [[capabilities]]
 kind = "process:exec"
